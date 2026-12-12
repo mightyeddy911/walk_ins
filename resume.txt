@@ -1,0 +1,279 @@
+\documentclass[10pt,a4paper]{article}
+
+%================================================
+% PACKAGES
+%================================================
+
+\usepackage[
+    a4paper,
+    top=0.55in,
+    bottom=0.55in,
+    left=0.65in,
+    right=0.65in
+]{geometry}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage[hidelinks]{hyperref}
+
+%================================================
+% PAGE SETTINGS
+%================================================
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+
+\urlstyle{same}
+\raggedbottom
+
+%================================================
+% SECTION FORMATTING
+%================================================
+
+\titleformat{\section}
+    {\large\bfseries}
+    {}
+    {0em}
+    {}
+    [\titlerule]
+
+\titlespacing*{\section}
+    {1pt}
+    {10pt}
+    {5pt}
+
+%================================================
+% LIST FORMATTING
+%================================================
+
+\setlist[itemize]{
+    leftmargin=1.25em,
+    itemsep=3pt,
+    topsep=3pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+\setstretch{1.08}
+%================================================
+% CUSTOM COMMANDS
+%================================================
+
+\newcommand{\resumeSubheading}[4]{
+    \textbf{#1} \hfill #2 \\
+    \textit{#3} \hfill \textit{#4}
+    \vspace{2pt}
+}
+
+\newcommand{\projectHeading}[2]{
+    \textbf{#1} \hfill #2
+    \vspace{2pt}
+}
+
+%================================================
+% DOCUMENT START
+%================================================
+
+\begin{document}
+
+%================================================
+% NAME
+%================================================
+
+\begin{center}
+    {\LARGE \textbf{Aniruddha Maity}}\\[4pt]
+    {\large Software Engineer}
+\end{center}
+
+
+%================================================
+% PROFESSIONAL SUMMARY
+%================================================
+
+\section*{PROFESSIONAL SUMMARY}
+
+Software Engineer with 4 years of experience designing, developing, and maintaining scalable enterprise backend applications using Java and Spring Boot. Experienced in REST API development, microservices, database integration, event-driven architecture, cloud engineering, and CI/CD automation. Developed enterprise data platforms supporting 27,000+ subscriptions and data delivery pipelines processing 200+ GB daily, reducing legacy storage costs by 30\%. Strong background in application security, unit testing, production support, troubleshooting, and the complete software development lifecycle. Three-time Recognition of Excellence award recipient.
+
+%================================================
+% TECHNICAL SKILLS
+%================================================
+
+\section*{TECHNICAL SKILLS}
+
+\textbf{Programming Languages:}
+Java 8+, Python
+
+\textbf{Backend Development:}
+Spring Boot, Spring Data JPA, Hibernate, REST APIs, Microservices, Spring AOP, Object-Oriented Programming
+
+\textbf{Databases and Caching:}
+MySQL, MongoDB, Redis, SQL, MongoDB Atlas Vector Search
+
+\textbf{Cloud and Infrastructure:}
+Google Cloud Platform (GCP), Cloud Run, Compute Engine, Cloud Functions, Cloud Logging, Dataflow, Docker
+
+\textbf{Messaging and Data Engineering:}
+Apache Kafka, Google Pub/Sub, Apache Beam, Event-Driven Architecture, ETL, Data Pipelines
+
+\textbf{Security:}
+Spring Security, OAuth 2.0, Microsoft Entra ID
+
+\textbf{Testing and Code Quality:}
+JUnit 5, Mockito, Unit Testing, SonarQube, Code Quality Gates
+
+\textbf{DevOps and Development Tools:}
+Git, Maven, Azure DevOps, CI/CD Pipelines, Agile/Scrum
+
+%================================================
+% PROFESSIONAL EXPERIENCE
+%================================================
+
+\section*{PROFESSIONAL EXPERIENCE}
+
+\resumeSubheading
+{SLB India Technology Centre}
+{Pune, India}
+{Software Engineer}
+{December 2024 -- Present}
+
+\begin{itemize}
+
+    \item Designed, developed, and maintained RESTful APIs for an enterprise data catalog and subscription platform using Java, Spring Boot, MySQL, and GCP Cloud Run, supporting 7,000+ cataloged datasets and 27,000+ subscriptions.
+
+    \item Designed and developed an event-driven data delivery system using Java, Apache Beam, Google managed message broker service Pub/Sub, and Dataflow to process 200+ GB of data daily, improving data delivery efficiency and reducing legacy storage costs by 30\%.
+
+    \item Implemented enterprise authentication and authorization using Spring Security, OAuth 2.0, and Microsoft Entra ID, securing backend services through centralized identity management.
+
+    \item Developed a cloud-native application monitoring and alerting solution using GCP Cloud Logging, Pub/Sub, Cloud Functions, Python, and SMTP to analyze application failure logs, automate notifications, and route production alerts to application owners.
+
+    \item Developed and deployed an AI-powered agent using Microsoft Copilot Studio and GCP Vertex AI, integrated with BigQuery, enabling end consumers to query daily data delivery statistics and subscription information.
+
+    \item Configured and maintained Azure DevOps CI/CD pipelines for automated application builds, unit testing, code quality checks, and deployments; integrated SonarQube quality gates, reducing manual deployment effort by 80\%.
+
+\end{itemize}
+
+\vspace{4pt}
+
+\resumeSubheading
+{SLB India Technology Centre}
+{Pune, India}
+{Associate Software Engineer}
+{August 2022 -- December 2024}
+
+\begin{itemize}
+
+    \item Designed and developed a containerized Spring Boot application for consumer compliance monitoring, SLA-based notifications, and operational reporting using Spring Data JPA, MySQL, and GCP Cloud Run, reducing manual effort by 70\%.
+
+    \item Developed and executed unit tests using JUnit 5 and Mockito, achieving 90\%+ test coverage and improving application reliability and maintainability.
+
+    \item Identified and remediated application code quality and security issues using SonarQube, resolving 100+ BLOCKER, CRITICAL, and MAJOR issues to improve software quality and security.
+
+    \item Provided production support for enterprise applications hosted on GCP Compute Engine by analyzing application logs, reviewing stack traces, performing root-cause analysis, and resolving 50+ production incidents.
+
+\end{itemize}
+
+%================================================
+% PROJECTS
+%================================================
+
+\section*{PROJECTS}
+
+\projectHeading
+{Active Cache Starter -- Spring Boot Redis Caching Framework}
+{GitHub: https://github.com/aniruddhamaity911/active-cache-starter}
+
+\begin{itemize}
+
+    \item Developed a reusable Spring Boot caching framework using Redis, Spring AOP, and custom annotations to implement cache read, write, and eviction operations, promoting reusable code and reducing repetitive development across applications.
+
+\end{itemize}
+
+\vspace{3pt}
+
+\projectHeading
+{Error Analyzer -- AI-Powered Production Log Analysis System}
+{GitHub: https://github.com/aniruddhamaity911/ErrorAnalyzerAgent}
+
+\begin{itemize}
+
+    \item Developed an AI-powered production log analysis system using Python, OpenAI, LangChain, LangGraph, and MongoDB Atlas Vector Search to analyze application failures, identify potential root causes, and improve production troubleshooting.
+
+\end{itemize}
+
+%================================================
+% EDUCATION
+%================================================
+
+\section*{EDUCATION}
+
+\noindent
+\textbf{Jadavpur University} \hfill Kolkata, India\\
+\textit{Master of Engineering in Computer Science and Engineering}
+\hfill \textit{Nov 2020 -- Jul 2022}
+
+\vspace{6pt}
+
+\noindent
+\textbf{Government College of Engineering and Textile Technology, Berhampore}
+\hfill Berhampore, India\\
+\textit{Bachelor of Technology in Computer Science and Engineering}
+\hfill \textit{Aug 2016 -- Aug 2020}
+```
+
+%================================================
+% CERTIFICATIONS
+%================================================
+
+\section*{CERTIFICATIONS}
+
+\begin{itemize}
+    \item AWS Certified Cloud Practitioner (CLF-C02)
+\end{itemize}
+
+%================================================
+% AWARDS AND RECOGNITION
+%================================================
+
+\section*{AWARDS AND RECOGNITION}
+
+\begin{itemize}
+    \item Three-time recipient of the Recognition of Excellence award at SLB for innovative technical contributions and professional performance.
+\end{itemize}
+
+%================================================
+% LANGUAGES
+%================================================
+
+\section*{LANGUAGES}
+
+\begin{itemize}
+    \item English
+    \item Bengali
+    \item Hindi
+\end{itemize}
+
+%================================================
+% DOCUMENT END
+%================================================
+%================================================
+% CONTACT INFORMATION
+%================================================
+
+\section*{CONTACT INFORMATION}
+
+Address: Pune, Maharashtra, 411015, India
+
+Phone: +91-8373017323
+
+Email: aniruddhaamaity911@gmail.com
+
+LinkedIn: https://www.linkedin.com/in/aniruddha-maity-3219b9139/
+
+GitHub: https://github.com/aniruddhamaity911
+
+\end{document}

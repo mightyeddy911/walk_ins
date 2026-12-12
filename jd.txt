@@ -1,0 +1,29 @@
+Responsibilities
+Conceive, design, develop, test, and implement software components, enhancements, fixes, and new applications across web and cloud-based platforms. 
+Contribute to and sometimes lead the design and implementation of custom applications, integrations, microservices, and APIs that support high-volume, highly scalable systems. 
+    Work independently to deliver assigned tasks from planning through implementation, adapting to changing business requirements while maintaining code quality and performance. 
+    Participate in agile ceremonies (sprint planning, stand-ups, demos, retrospectives) and collaborate with product, design, QA, and other stakeholders to define scalable, maintainable solutions. 
+    Perform regular code reviews, enforce coding standards, and support unit, behavioral, and integration testing to ensure high-quality, secure, and performant software. 
+    Monitor applications using tools such as Splunk, AppDynamics, or similar solutions, troubleshoot production issues, and proactively improve system reliability and run quality. 
+    Explain difficult or sensitive technical concepts to non-technical partners and collaborate across teams to align on requirements, architecture, and implementation approaches. 
+    Offer guidance and informal mentorship to junior engineers by sharing best practices, providing constructive feedback, and modeling effective problem-solving approaches. 
+
+Required Qualifications
+
+    Strong proficiency in Java for building production-grade, scalable applications and services. 
+    Experience developing front-end applications using JavaScript frameworks such as Angular and/or React, and back-end services using Node.js. 
+    Knowledge of microservices architectures, RESTful web services, and API design for high-throughput, low-latency distributed systems. 
+    Proficiency in object-oriented programming, design principles, and common design patterns for multi-tier web applications. 
+    Experience with event-driven architectures and messaging technologies such as Pub/Sub or Kafka. 
+    Strong knowledge of unit testing, behavioral or component testing, and continuous integration practices and tools. 
+    Experience using monitoring and logging tools such as Splunk, AppDynamics, New Relic, or similar platforms to support production systems. 
+    Ability to work effectively in agile teams, collaborate with cross-functional partners, and communicate clearly with technical and business stakeholders. 
+    Demonstrated strong problem-solving and analytical skills, with attention to detail and a commitment to delivering high-quality solutions. 
+    Minimum Required Education: Bachelor’s Degree in Computer Science, Engineering, Information Systems, or a related technical field, or equivalent experience. 
+    Years Of Experience: 5+ years of professional software engineering experience, including full software development lifecycle responsibilities. 
+
+Preferred Qualifications
+
+    Experience developing cloud-based or cloud-native solutions using AWS or similar platforms, including managed and serverless technologies such as Docker, ECS, Lambda, or Kubernetes. 
+    Database design and implementation experience with both relational and NoSQL databases, such as MariaDB, DynamoDB, or MongoDB. 
+    Experience with QA and software analytics tools, CI/CD pipelines, and automated release management systems. 
